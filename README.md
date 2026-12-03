@@ -1,4 +1,6 @@
+## Live Demo
 
+[KanMind – Live Demo](https://kanmind.magdalenalaurisch.de/)
 # KanMind Backend
 
 KanMind is a Kanban task management application built with Django and Django REST Framework.
